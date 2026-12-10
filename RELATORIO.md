@@ -1,7 +1,5 @@
 # Relatório de segurança — API de tarefas
 
-**Repositório GitHub (privado):** [COLE AQUI O LINK DO REPOSITÓRIO]
-
 ## Preparação do ambiente
 
 Execute os comandos a partir da pasta `tarefas-api`, em uma cópia limpa do repositório. Configure `ADMIN_SENHA` no arquivo `.env` antes de criar os dados iniciais. A cópia limpa garante que os IDs de exemplo abaixo correspondam aos dados do seed.
